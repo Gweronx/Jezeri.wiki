@@ -37,6 +37,5 @@ start main()
 finish
 ```
 # Logic
-Another three logic things. `if`, `if otherwise` and `otherwise`.  
-
+Also three things for logic. `if`, `if otherwise` and `otherwise`.  
 `if` works just like Pythons `if`, `if otherwise` is just `elif`, and `otherwise` is just `else`.
